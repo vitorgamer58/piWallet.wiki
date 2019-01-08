@@ -60,6 +60,10 @@ Regular linux system permissions should prevent an attacker from gaining root af
 
 We expect this to be hard to do, but you never know... 
 
+### User and Passwords database
+
+ Users and Passwords are saved in database, encrypted with [MD5](https://en.wikipedia.org/wiki/MD5).
+
 
 ## Attacks on *coind (asset 1)
 
