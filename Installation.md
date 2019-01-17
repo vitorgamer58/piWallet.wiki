@@ -116,7 +116,7 @@ For more information please enable error debugging by uncommenting the first thr
 
 # Improve Security
 
-## hidden apache version
+### hidden apache version
 
 `sudo nano /etc/apache2/apache2.conf`
 
@@ -127,7 +127,7 @@ ServerTokens Prod
 ServerSignature Off
 ```
 
-## hidden PHP version
+### hidden PHP version
 
 `sudo nano /etc/php5/apache2/php.ini`
 
@@ -136,6 +136,5 @@ and find `expose_php On`, set to `expose_php Off`
 this is important to prevent malicious people from obtaining information such as: Apache version and your linux version - they are information that can be useful to a hacker.
 
 
-
-## Use HTTP`S
+### use HTTPS
 follow this: https://www.digitalocean.com/community/tutorials/how-to-secure-apache-with-let-s-encrypt-on-ubuntu-14-04
